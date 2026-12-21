@@ -1,0 +1,47 @@
+{
+  "name": "n8n-nodes-showinai",
+  "version": "1.0.0",
+  "description": "n8n social media automation & AI SEO node by ShowInAI — audit AI search visibility, generate SEO articles & AI videos, and auto post to 28+ platforms",
+  "keywords": [
+    "n8n-community-node-package",
+    "showinai",
+    "social-media-automation",
+    "auto-post",
+    "social-media-api",
+    "ai-seo",
+    "geo",
+    "ai-visibility",
+    "ai-video",
+    "llms-txt"
+  ],
+  "license": "MIT",
+  "homepage": "https://www.showinai.com/features/agent-multi-platform-publishing/",
+  "author": {
+    "name": "ShowInAI",
+    "email": "support@showinai.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/showinai/showinai-plugins.git"
+  },
+  "main": "nodes/ShowInAi/ShowInAi.node.js",
+  "files": [
+    "credentials/",
+    "nodes/"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "credentials/ShowInAiApi.credentials.js"
+    ],
+    "nodes": [
+      "nodes/ShowInAi/ShowInAi.node.js"
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
