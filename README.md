@@ -1,6 +1,6 @@
 # n8n-nodes-showinai
 
-Official [ShowInAI](https://www.showinai.com/) community node for **n8n** — automate multi-platform social posting across 28+ channels, generate SEO articles and vertical AI short videos, and trigger AI search visibility (GEO) audits directly inside your n8n workflows.
+Official [ShowInAI](https://www.showinai.com/) community node for **n8n** — automate multi-platform social posting across 25+ channels, generate SEO articles and vertical AI short videos, and trigger AI search visibility (GEO) audits directly inside your n8n workflows.
 
 ## Installation
 
@@ -22,9 +22,10 @@ Create a scoped API key in your [ShowInAI Workspace](https://www.showinai.com/re
 
 ## Operations
 
-- **Publish (`publishContent`)**: Auto post or save draft-first updates across 28+ connected social and blog channels (LinkedIn, X, Reddit, Medium, WordPress, Bluesky, Telegram, and more) with deterministic idempotency keys and canonical URL preservation.
-- **Content (`generateContent`)**: Generate citation-ready SEO articles, 10s/60s vertical AI videos, or 3-minute podcasts.
-- **Audit (`triggerAudit`)**: Run technical AI readiness and visibility scans on your sites.
+- **Publish (`listChannels`, `publishContent`, `getDelivery`)**: List connected channels, auto post or save draft-first updates across 25+ connected social and blog channels (LinkedIn, X, Reddit, Medium, WordPress, Bluesky, Telegram, and more), and poll delivery status.
+- **Content (`generate`, `estimate`, `getStatus`)**: Generate citation-ready SEO articles, 5s–30s vertical AI short videos (`video_ai_gen_lite`), 60s explainer videos (`video_standard`), or 3-minute podcasts (`podcast_standard`).
+- **Audit (`create`, `getStatus`)**: Run technical AI readiness and visibility scans on your sites.
+- **Site & Decisions (`listSites`, `listDecisions`, `pageDraft`)**: List owned sites, fetch pending Decision Brain proposals, and generate safe page fix drafts.
 
 ## Documentation & Links
 
